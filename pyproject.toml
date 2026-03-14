@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fluxo-desktop"
+version = "0.1.0"
+description = "App desktop offline para controle financeiro 60-20-20."
+readme = "README_DESKTOP.md"
+requires-python = ">=3.12"
+dependencies = [
+  "PySide6>=6.8,<7",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8,<9",
+  "PyInstaller>=6.10,<7",
+]
+
+[project.scripts]
+fluxo-desktop = "fluxo_desktop.main:main"
+
+[tool.setuptools]
+packages = ["fluxo_desktop", "fluxo_desktop.ui"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
