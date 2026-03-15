@@ -1,10 +1,14 @@
 __all__ = [
-    "dashboard_tab",
+    "categories_page",
+    "chart_data",
+    "chart_widgets",
+    "dashboard_page",
     "helpers",
     "main_window",
     "onboarding_dialog",
-    "settings_tab",
+    "page_base",
+    "planning_page",
     "theme",
-    "transactions_tab",
+    "transactions_page",
+    "widgets",
 ]
-
